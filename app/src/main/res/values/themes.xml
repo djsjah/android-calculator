@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Calculator" parent="Theme.AppCompat.Light.NoActionBar" />
+
+    <style name="DefaultButton">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginStart">1dp</item>
+        <item name="android:layout_marginEnd">1dp</item>
+        <item name="android:layout_marginTop">1dp</item>
+        <item name="android:layout_marginBottom">1dp</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">35sp</item>
+    </style>
+
+    <style name="MainButton" parent="DefaultButton">
+        <item name="android:background">@color/middle_grey</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="ActionButton" parent="DefaultButton">
+        <item name="android:background">@color/strong_orange</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="NumberButton" parent="DefaultButton">>
+        <item name="android:background">@color/black_olive</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+    
+    <style name="AdditionalButton" parent="DefaultButton">
+        <item name="android:background">@color/mostly_black</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+</resources>

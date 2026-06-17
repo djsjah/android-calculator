@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <TextView
+        android:id="@+id/math_operation"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textColor="@color/white"
+        android:gravity="bottom|end"
+        android:ellipsize="start"
+        android:textSize="40sp"
+        android:singleLine="true"
+        android:layout_weight="2"/>
+
+    <LinearLayout
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="0dp">
+
+            <TextView
+                android:id="@+id/buttonVariableX"
+                style="@style/AdditionalButton"
+                android:text="@string/variable_x"/>
+
+            <TextView
+                android:id="@+id/buttonVariableY"
+                style="@style/AdditionalButton"
+                android:text="@string/variable_y"/>
+
+            <TextView
+                android:id="@+id/buttonLeftParenthesis"
+                style="@style/AdditionalButton"
+                android:text="@string/left_parenthesis"/>
+
+            <TextView
+                android:id="@+id/buttonRightParenthesis"
+                style="@style/AdditionalButton"
+                android:text="@string/right_parenthesis"/>
+
+            <TextView
+                android:id="@+id/buttonAC"
+                style="@style/MainButton"
+                android:text="@string/AC"/>
+
+            <TextView
+                style="@style/MainButton"
+                android:text="@string/sign"/>
+
+            <TextView
+                android:id="@+id/buttonPercent"
+                style="@style/MainButton"
+                android:text="@string/interest"/>
+
+            <TextView
+                android:id="@+id/buttonDivision"
+                style="@style/ActionButton"
+                android:text="@string/division"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="0dp">
+
+            <TextView
+                android:id="@+id/buttonVariableZ"
+                style="@style/AdditionalButton"
+                android:text="@string/variable_z"/>
+
+            <TextView
+                android:id="@+id/buttonPI"
+                style="@style/AdditionalButton"
+                android:text="@string/pi"/>
+
+            <TextView
+                android:id="@+id/buttonExp"
+                style="@style/AdditionalButton"
+                android:text="@string/exp"/>
+
+            <TextView
+                android:id="@+id/buttonRand"
+                style="@style/AdditionalButton"
+                android:text="@string/random_value"/>
+
+            <TextView
+                android:id="@+id/button7"
+                style="@style/NumberButton"
+                android:text="@string/digit_seven"/>
+
+            <TextView
+                android:id="@+id/button8"
+                style="@style/NumberButton"
+                android:text="@string/digit_eight"/>
+
+            <TextView
+                android:id="@+id/button9"
+                style="@style/NumberButton"
+                android:text="@string/digit_nine" />
+
+            <TextView
+                android:id="@+id/buttonMultiplication"
+                style="@style/ActionButton"
+                android:text="@string/multiplication"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="0dp">
+
+            <TextView
+                android:id="@+id/buttonSIN"
+                style="@style/AdditionalButton"
+                android:text="@string/sin"/>
+
+            <TextView
+                android:id="@+id/buttonCOS"
+                style="@style/AdditionalButton"
+                android:text="@string/cos"/>
+
+            <TextView
+                android:id="@+id/buttonTG"
+                style="@style/AdditionalButton"
+                android:text="@string/tg"/>
+
+            <TextView
+                android:id="@+id/buttonCTG"
+                style="@style/AdditionalButton"
+                android:text="@string/ctg"/>
+
+            <TextView
+                android:id="@+id/button4"
+                style="@style/NumberButton"
+                android:text="@string/digit_four"/>
+
+            <TextView
+                android:id="@+id/button5"
+                style="@style/NumberButton"
+                android:text="@string/digit_five"/>
+
+            <TextView
+                android:id="@+id/button6"
+                style="@style/NumberButton"
+                android:text="@string/digit_six"/>
+
+            <TextView
+                android:id="@+id/buttonMinus"
+                style="@style/ActionButton"
+                android:text="@string/difference"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="0dp">
+
+            <TextView
+                android:id="@+id/buttonFactorial"
+                style="@style/AdditionalButton"
+                android:text="@string/factorial"/>
+
+            <TextView
+                android:id="@+id/buttonExpDegreeX"
+                style="@style/AdditionalButton"
+                android:text="@string/exp_degree_x"/>
+
+            <TextView
+                android:id="@+id/buttonDegreeTwo"
+                style="@style/AdditionalButton"
+                android:text="@string/degree_2"/>
+
+            <TextView
+                android:id="@+id/buttonDegreeThree"
+                style="@style/AdditionalButton"
+                android:text="@string/degree_3"/>
+
+            <TextView
+                android:id="@+id/button1"
+                style="@style/NumberButton"
+                android:text="@string/digit_one"/>
+
+            <TextView
+                android:id="@+id/button2"
+                style="@style/NumberButton"
+                android:text="@string/digit_two"/>
+
+            <TextView
+                android:id="@+id/button3"
+                style="@style/NumberButton"
+                android:text="@string/digit_three"/>
+
+            <TextView
+                android:id="@+id/buttonPlus"
+                style="@style/ActionButton"
+                android:text="@string/addition"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="0dp">
+
+            <TextView
+                android:id="@+id/buttonLogE"
+                style="@style/AdditionalButton"
+                android:text="@string/log_e"/>
+
+            <TextView
+                android:id="@+id/buttonLog10"
+                style="@style/AdditionalButton"
+                android:text="@string/log_10"/>
+
+            <TextView
+                android:id="@+id/buttonSQRT"
+                style="@style/AdditionalButton"
+                android:text="@string/sqrt"/>
+
+            <TextView
+                android:id="@+id/buttonCBR"
+                style="@style/AdditionalButton"
+                android:text="@string/cbr"/>
+
+            <TextView
+                android:id="@+id/button0"
+                style="@style/NumberButton"
+                android:text="@string/digit_zero"
+                android:layout_weight="2"/>
+
+            <TextView
+                android:id="@+id/buttonDelimiter"
+                style="@style/NumberButton"
+                android:text="@string/delimiter" />
+
+            <TextView
+                android:id="@+id/buttonEquals"
+                style="@style/ActionButton"
+                android:text="@string/equals" />
+
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

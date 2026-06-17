@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Calculator</string>
+
+    <string name="AC">AC</string>
+    <string name="sign">+/-</string>
+    <string name="interest">%</string>
+
+    <string name="left_parenthesis">(</string>
+    <string name="right_parenthesis">)</string>
+
+    <string name="division">÷</string>
+    <string name="multiplication">×</string>
+    <string name="difference">-</string>
+    <string name="addition">+</string>
+    <string name="equals">=</string>
+    <string name="delimiter">,</string>
+    <string name="log_e">ln</string>
+    <string name="log_10">lg</string>
+    <string name="sin">sin</string>
+    <string name="cos">cos</string>
+    <string name="tg">tg</string>
+    <string name="ctg">ctg</string>
+    <string name="exp_degree_x">eˣ</string>
+    <string name="degree_2">x²</string>
+    <string name="degree_3">x³</string>
+    <string name="sqrt">√</string>
+    <string name="cbr">∛</string>
+    <string name="factorial">x!</string>
+
+    <string name="digit_zero">0</string>
+    <string name="digit_one">1</string>
+    <string name="digit_two">2</string>
+    <string name="digit_three">3</string>
+    <string name="digit_four">4</string>
+    <string name="digit_five">5</string>
+    <string name="digit_six">6</string>
+    <string name="digit_seven">7</string>
+    <string name="digit_eight">8</string>
+    <string name="digit_nine">9</string>
+
+    <string name="pi">π</string>
+    <string name="exp">e</string>
+    <string name="random_value">Rand</string>
+    <string name="variable_x">x</string>
+    <string name="variable_y">y</string>
+    <string name="variable_z">z</string>
+    <string name="set_number">Введите число</string>
+    <string name="ok">OK</string>
+    <string name="x">X %s</string>
+    <string name="y">Y %s</string>
+    <string name="z">Z %s</string>
+
+</resources>
